@@ -3,7 +3,7 @@ High-school student in Russia · applying to study Data Science and Statistics, 
 
 I build statistical tools that check whether data is strong enough to act on, and they are allowed to answer
 "not enough data yet". I test them on financial markets, where every forecast meets its outcome, and they showed
-that one of my own findings was mostly an error. I have also built web apps for early-stage student teams. I work with an AI coding assistant; the questions, tests and
+that one of my own findings was mostly an error. I have also built web apps for early-stage student teams. I work with an AI coding assistant; the questions, statistical tests and
 pass rules are mine.
 
 <img src="https://raw.githubusercontent.com/markkturkk-a11y/portfolio/decision-rehearsal-lab/docs/figures/cafe_rule.png" alt="A café staffing rule that looked like a win after 60 days; with two years of data its average gain could not be told apart from zero" width="640">
