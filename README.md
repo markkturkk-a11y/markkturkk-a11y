@@ -23,7 +23,7 @@ pass rules are mine.
 | [**Trading bot system**](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system) | Demo-account trading bots, the backtesting platforms behind them, and the checks that kept them honest. | the bot's own code and my research simulator made exactly the same trades over 94.7 million price updates |
 | [**Web apps for student startup teams**](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products) | Twelve apps in 14 weeks for student teams, built by directing AI coding agents, eleven of them on one reusable core; scores come from tested engines, never from the language model. | about 2,600 automated test definitions |
 
-I started automating trades in February 2026; the main research repository (514 commits, private) began in July 2026 and keeps the original commit dates; the web apps were built in separate team repositories. These public copies were made in December 2026.
+I started building trading backtests in February 2026; the main research repository (514 commits, private) began in July 2026 and keeps the original commit dates; the web apps were built in separate team repositories. These public copies were made in December 2026.
 
 Python · statistics · machine learning · TypeScript · Next.js · Supabase · MetaTrader 5
 
